@@ -1,0 +1,613 @@
+{
+  "generated_utc": "2026-11-27T14:56:34+00:00",
+  "test_images": 1209,
+  "classes": [
+    "dyed-lifted-polyps",
+    "dyed-resection-margins",
+    "esophagitis",
+    "normal-cecum",
+    "normal-pylorus",
+    "normal-z-line",
+    "polyps",
+    "ulcerative-colitis"
+  ],
+  "models": {
+    "svm": {
+      "accuracy": 0.5913978494623656,
+      "macro_precision": 0.5734820524213651,
+      "macro_recall": 0.591607492083729,
+      "macro_f1": 0.5762186203616828,
+      "n_test": 1209,
+      "confusion_matrix": [
+        [
+          48,
+          56,
+          1,
+          18,
+          0,
+          0,
+          19,
+          9
+        ],
+        [
+          38,
+          71,
+          1,
+          20,
+          0,
+          0,
+          16,
+          8
+        ],
+        [
+          0,
+          0,
+          81,
+          0,
+          19,
+          48,
+          0,
+          3
+        ],
+        [
+          4,
+          3,
+          0,
+          131,
+          0,
+          0,
+          7,
+          5
+        ],
+        [
+          0,
+          1,
+          12,
+          0,
+          128,
+          8,
+          1,
+          0
+        ],
+        [
+          2,
+          0,
+          39,
+          0,
+          12,
+          95,
+          1,
+          1
+        ],
+        [
+          30,
+          18,
+          1,
+          22,
+          2,
+          0,
+          40,
+          37
+        ],
+        [
+          2,
+          4,
+          0,
+          13,
+          2,
+          3,
+          8,
+          121
+        ]
+      ],
+      "per_class": [
+        {
+          "class": "dyed-lifted-polyps",
+          "precision": 0.3870967741935484,
+          "recall": 0.31788079470198677,
+          "f1": 0.3490909090909091,
+          "support": 151
+        },
+        {
+          "class": "dyed-resection-margins",
+          "precision": 0.46405228758169936,
+          "recall": 0.461038961038961,
+          "f1": 0.46254071661237783,
+          "support": 154
+        },
+        {
+          "class": "esophagitis",
+          "precision": 0.6,
+          "recall": 0.5364238410596026,
+          "f1": 0.5664335664335665,
+          "support": 151
+        },
+        {
+          "class": "normal-cecum",
+          "precision": 0.6421568627450981,
+          "recall": 0.8733333333333333,
+          "f1": 0.7401129943502824,
+          "support": 150
+        },
+        {
+          "class": "normal-pylorus",
+          "precision": 0.7852760736196319,
+          "recall": 0.8533333333333334,
+          "f1": 0.8178913738019169,
+          "support": 150
+        },
+        {
+          "class": "normal-z-line",
+          "precision": 0.6168831168831169,
+          "recall": 0.6333333333333333,
+          "f1": 0.625,
+          "support": 150
+        },
+        {
+          "class": "polyps",
+          "precision": 0.43478260869565216,
+          "recall": 0.26666666666666666,
+          "f1": 0.3305785123966942,
+          "support": 150
+        },
+        {
+          "class": "ulcerative-colitis",
+          "precision": 0.657608695652174,
+          "recall": 0.7908496732026143,
+          "f1": 0.7181008902077152,
+          "support": 153
+        }
+      ],
+      "name": "HOG + Linear SVM",
+      "latency_ms_cpu": 1.5902920004009502,
+      "model_file_mb": 0.150251,
+      "train_seconds": 1489.6380579471588,
+      "n_parameters": 14120,
+      "val_macro_f1": 0.5864339243292032,
+      "hyperparameters": {
+        "pixels_per_cell": 16,
+        "C": 0.001,
+        "n_features": 1764,
+        "image_size": 128,
+        "orientations": 9
+      }
+    },
+    "cnn": {
+      "accuracy": 0.9181141439205955,
+      "macro_precision": 0.9201743089568231,
+      "macro_recall": 0.9181990771423962,
+      "macro_f1": 0.9177420418177096,
+      "n_test": 1209,
+      "confusion_matrix": [
+        [
+          141,
+          6,
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          11,
+          142,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          111,
+          0,
+          0,
+          40,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          148,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          149,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          16,
+          0,
+          1,
+          133,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          2,
+          0,
+          0,
+          143,
+          4
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          6,
+          143
+        ]
+      ],
+      "per_class": [
+        {
+          "class": "dyed-lifted-polyps",
+          "precision": 0.9215686274509803,
+          "recall": 0.9337748344370861,
+          "f1": 0.9276315789473685,
+          "support": 151
+        },
+        {
+          "class": "dyed-resection-margins",
+          "precision": 0.9594594594594594,
+          "recall": 0.922077922077922,
+          "f1": 0.9403973509933775,
+          "support": 154
+        },
+        {
+          "class": "esophagitis",
+          "precision": 0.8740157480314961,
+          "recall": 0.7350993377483444,
+          "f1": 0.7985611510791367,
+          "support": 151
+        },
+        {
+          "class": "normal-cecum",
+          "precision": 0.9736842105263158,
+          "recall": 0.9866666666666667,
+          "f1": 0.9801324503311258,
+          "support": 150
+        },
+        {
+          "class": "normal-pylorus",
+          "precision": 0.9802631578947368,
+          "recall": 0.9933333333333333,
+          "f1": 0.9867549668874173,
+          "support": 150
+        },
+        {
+          "class": "normal-z-line",
+          "precision": 0.7687861271676301,
+          "recall": 0.8866666666666667,
+          "f1": 0.8235294117647058,
+          "support": 150
+        },
+        {
+          "class": "polyps",
+          "precision": 0.910828025477707,
+          "recall": 0.9533333333333334,
+          "f1": 0.9315960912052117,
+          "support": 150
+        },
+        {
+          "class": "ulcerative-colitis",
+          "precision": 0.9727891156462585,
+          "recall": 0.934640522875817,
+          "f1": 0.9533333333333334,
+          "support": 153
+        }
+      ],
+      "name": "MobileNetV2",
+      "latency_ms_cpu": 38.25906199745077,
+      "model_file_mb": 9.173323,
+      "train_seconds": 1628.068243265152,
+      "n_parameters": 2234120,
+      "val_macro_f1": 0.9160253263099716,
+      "hyperparameters": {
+        "lr": 0.001,
+        "epoch": 8,
+        "epochs": 8,
+        "batch_size": 48,
+        "optimizer": "AdamW"
+      }
+    }
+  },
+  "mcnemar": {
+    "model_a": "svm",
+    "model_b": "cnn",
+    "a_right_b_wrong": 35,
+    "a_wrong_b_right": 430,
+    "both_right": 680,
+    "both_wrong": 64,
+    "p_value": 1.3658210340659348e-87
+  },
+  "dataset": {
+    "total_images": 8000,
+    "per_class": {
+      "dyed-lifted-polyps": 1000,
+      "dyed-resection-margins": 1000,
+      "esophagitis": 1000,
+      "normal-cecum": 1000,
+      "normal-pylorus": 1000,
+      "normal-z-line": 1000,
+      "polyps": 1000,
+      "ulcerative-colitis": 1000
+    },
+    "duplicate_rule": {
+      "joint_max": 10,
+      "frame_max": 6,
+      "center_max": 16
+    },
+    "label_conflict_images": 2,
+    "exact_duplicate_pairs": 12,
+    "near_duplicate_pairs": 94,
+    "cross_class_pairs": 14,
+    "multi_image_groups": 85,
+    "images_in_multi_groups": 177,
+    "min_resolution": [
+      576,
+      576
+    ],
+    "max_resolution": [
+      1920,
+      1080
+    ]
+  },
+  "split": {
+    "train": {
+      "dyed-lifted-polyps": 699,
+      "dyed-resection-margins": 697,
+      "esophagitis": 699,
+      "normal-cecum": 701,
+      "normal-pylorus": 702,
+      "normal-z-line": 700,
+      "polyps": 699,
+      "ulcerative-colitis": 699
+    },
+    "val": {
+      "dyed-lifted-polyps": 150,
+      "dyed-resection-margins": 149,
+      "esophagitis": 150,
+      "normal-cecum": 149,
+      "normal-pylorus": 148,
+      "normal-z-line": 150,
+      "polyps": 151,
+      "ulcerative-colitis": 148
+    },
+    "test": {
+      "dyed-lifted-polyps": 151,
+      "dyed-resection-margins": 154,
+      "esophagitis": 151,
+      "normal-cecum": 150,
+      "normal-pylorus": 150,
+      "normal-z-line": 150,
+      "polyps": 150,
+      "ulcerative-colitis": 153
+    }
+  },
+  "svm_search": [
+    {
+      "pixels_per_cell": 8,
+      "n_features": 8100,
+      "C": 0.0001,
+      "val_accuracy": 0.5866108786610879,
+      "val_macro_f1": 0.5767520237128243,
+      "fit_seconds": 26.9
+    },
+    {
+      "pixels_per_cell": 8,
+      "n_features": 8100,
+      "C": 0.001,
+      "val_accuracy": 0.5263598326359833,
+      "val_macro_f1": 0.5214200016214321,
+      "fit_seconds": 65.7
+    },
+    {
+      "pixels_per_cell": 8,
+      "n_features": 8100,
+      "C": 0.01,
+      "val_accuracy": 0.4903765690376569,
+      "val_macro_f1": 0.48600519255178776,
+      "fit_seconds": 239.7
+    },
+    {
+      "pixels_per_cell": 8,
+      "n_features": 8100,
+      "C": 0.1,
+      "val_accuracy": 0.4786610878661088,
+      "val_macro_f1": 0.47580557897057113,
+      "fit_seconds": 1068.7
+    },
+    {
+      "pixels_per_cell": 16,
+      "n_features": 1764,
+      "C": 0.0001,
+      "val_accuracy": 0.5882845188284519,
+      "val_macro_f1": 0.5736864500488159,
+      "fit_seconds": 8.2
+    },
+    {
+      "pixels_per_cell": 16,
+      "n_features": 1764,
+      "C": 0.001,
+      "val_accuracy": 0.594979079497908,
+      "val_macro_f1": 0.5864339243292032,
+      "fit_seconds": 13.1
+    },
+    {
+      "pixels_per_cell": 16,
+      "n_features": 1764,
+      "C": 0.01,
+      "val_accuracy": 0.5606694560669456,
+      "val_macro_f1": 0.5578151241569125,
+      "fit_seconds": 20.8
+    },
+    {
+      "pixels_per_cell": 16,
+      "n_features": 1764,
+      "C": 0.1,
+      "val_accuracy": 0.5338912133891214,
+      "val_macro_f1": 0.5335731057895644,
+      "fit_seconds": 30.9
+    }
+  ],
+  "cnn_history": [
+    {
+      "lr": 0.001,
+      "epoch": 1,
+      "train_loss": 1.476034395433989,
+      "val_accuracy": 0.8694560669456067,
+      "val_macro_f1": 0.8683660945212555,
+      "seconds": 101.6
+    },
+    {
+      "lr": 0.001,
+      "epoch": 2,
+      "train_loss": 0.7240050674507327,
+      "val_accuracy": 0.8895397489539749,
+      "val_macro_f1": 0.8883359112325613,
+      "seconds": 98.7
+    },
+    {
+      "lr": 0.001,
+      "epoch": 3,
+      "train_loss": 0.6682018938875778,
+      "val_accuracy": 0.897071129707113,
+      "val_macro_f1": 0.8972412119998596,
+      "seconds": 98.2
+    },
+    {
+      "lr": 0.001,
+      "epoch": 4,
+      "train_loss": 0.6331329233225453,
+      "val_accuracy": 0.902092050209205,
+      "val_macro_f1": 0.9019144668530059,
+      "seconds": 98.0
+    },
+    {
+      "lr": 0.001,
+      "epoch": 5,
+      "train_loss": 0.6118712022186945,
+      "val_accuracy": 0.906276150627615,
+      "val_macro_f1": 0.9057753478959112,
+      "seconds": 99.4
+    },
+    {
+      "lr": 0.001,
+      "epoch": 6,
+      "train_loss": 0.592276337787541,
+      "val_accuracy": 0.9154811715481171,
+      "val_macro_f1": 0.9154238108951778,
+      "seconds": 98.2
+    },
+    {
+      "lr": 0.001,
+      "epoch": 7,
+      "train_loss": 0.5776186323404483,
+      "val_accuracy": 0.9138075313807531,
+      "val_macro_f1": 0.9134798926216519,
+      "seconds": 99.0
+    },
+    {
+      "lr": 0.001,
+      "epoch": 8,
+      "train_loss": 0.5760491469487538,
+      "val_accuracy": 0.9163179916317992,
+      "val_macro_f1": 0.9160253263099716,
+      "seconds": 98.2
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 1,
+      "train_loss": 1.8298452752585748,
+      "val_accuracy": 0.7866108786610879,
+      "val_macro_f1": 0.7808438115143734,
+      "seconds": 98.0
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 2,
+      "train_loss": 0.8509905131226185,
+      "val_accuracy": 0.8887029288702929,
+      "val_macro_f1": 0.8881768876893454,
+      "seconds": 100.4
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 3,
+      "train_loss": 0.711862022149043,
+      "val_accuracy": 0.8861924686192468,
+      "val_macro_f1": 0.885613505553516,
+      "seconds": 102.4
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 4,
+      "train_loss": 0.6771729301775754,
+      "val_accuracy": 0.901255230125523,
+      "val_macro_f1": 0.9007855775058335,
+      "seconds": 103.6
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 5,
+      "train_loss": 0.6585848028102544,
+      "val_accuracy": 0.897907949790795,
+      "val_macro_f1": 0.8971443643449576,
+      "seconds": 105.2
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 6,
+      "train_loss": 0.6445746243298267,
+      "val_accuracy": 0.900418410041841,
+      "val_macro_f1": 0.8998162193358401,
+      "seconds": 111.9
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 7,
+      "train_loss": 0.637450803425416,
+      "val_accuracy": 0.897907949790795,
+      "val_macro_f1": 0.8971112776954144,
+      "seconds": 106.9
+    },
+    {
+      "lr": 0.0003,
+      "epoch": 8,
+      "train_loss": 0.6374779519990481,
+      "val_accuracy": 0.900418410041841,
+      "val_macro_f1": 0.8996293642900786,
+      "seconds": 107.1
+    }
+  ],
+  "environment": {
+    "python": "3.12.10",
+    "torch": "2.14.1",
+    "torchvision": "0.29.1",
+    "scikit_learn": "1.9.1",
+    "train_device": "mps",
+    "machine": "arm64"
+  }
+}

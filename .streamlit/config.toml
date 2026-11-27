@@ -1,0 +1,25 @@
+[theme]
+base = "light"
+primaryColor = "#2346C4"
+backgroundColor = "#F6F3ED"
+secondaryBackgroundColor = "#ECE7DE"
+textColor = "#1C1D20"
+borderColor = "#D9D3C7"
+linkColor = "#2346C4"
+baseRadius = "3px"
+showWidgetBorder = true
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap"
+headingFont = "Newsreader:https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+codeFont = "IBM Plex Mono:https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&display=swap"
+headingFontWeights = 400
+chartCategoricalColors = ["#2346C4", "#8C877D", "#1C1D20"]
+
+[client]
+toolbarMode = "minimal"
+showSidebarNavigation = false
+
+[server]
+maxUploadSize = 10
+
+[browser]
+gatherUsageStats = false

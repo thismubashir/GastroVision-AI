@@ -1,0 +1,19 @@
+# Full environment for the notebook (training + evaluation) on macOS / Linux.
+torch==2.14.1
+torchvision==0.29.1
+streamlit==1.67.0
+scikit-learn==1.9.1
+scikit-image==0.26.0
+numpy==2.5.5
+pillow==13.0.0
+pandas==3.1.1
+scipy==1.18.1
+matplotlib
+ImageHash==4.3.2
+certifi
+jupyter
+nbformat
+nbconvert
+python-pptx
+psutil
+pytest

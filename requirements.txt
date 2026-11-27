@@ -1,0 +1,17 @@
+# Runtime dependencies for the Streamlit web app (CPU-only inference).
+# On Linux (Streamlit Community Cloud) torch/torchvision come from direct CPU-only wheel URLs, so no
+# multi-GB CUDA packages are installed and every other package still resolves from PyPI (uv-compatible).
+# Elsewhere (macOS / Windows) the regular PyPI wheels of the same versions are used.
+torch @ https://download.pytorch.org/whl/cpu/torch-2.14.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.29.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.12"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.14.1%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.13"
+torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.29.1%2Bcpu-cp313-cp313-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.13"
+torch @ https://download.pytorch.org/whl/cpu/torch-2.14.1%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.14"
+torchvision @ https://download.pytorch.org/whl/cpu/torchvision-0.29.1%2Bcpu-cp314-cp314-manylinux_2_28_x86_64.whl ; sys_platform == "linux" and platform_machine == "x86_64" and python_version == "3.14"
+torch==2.14.1 ; sys_platform != "linux" or platform_machine != "x86_64"
+torchvision==0.29.1 ; sys_platform != "linux" or platform_machine != "x86_64"
+streamlit==1.67.0
+scikit-learn==1.9.1
+scikit-image==0.26.0
+numpy==2.5.5
+pillow==13.0.0
