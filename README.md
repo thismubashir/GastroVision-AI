@@ -1,6 +1,6 @@
 # GastroVision AI — Gastrointestinal Endoscopy Image Classification
 
-**Live application:** _pending deployment verification_
+**Live application:** https://thismubashir-gastrovision-ai-app-vjiybu.streamlit.app/
 
 GastroVision AI classifies gastrointestinal endoscopy images into the eight classes of the public
 [Kvasir v2](https://datasets.simula.no/kvasir/) dataset. It compares a traditional machine learning pipeline
