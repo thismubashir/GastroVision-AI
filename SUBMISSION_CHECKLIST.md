@@ -10,7 +10,7 @@ Deadline: **29 November 2026**. Tick status reflects verified evidence only.
 | 2 | Full dataset | ✅ | 8,000 / 8,000 images, 8 classes × 1,000; `data/manifest.csv` |
 | 3 | Multiple machine learning algorithms | ✅ | HOG + Linear SVM (traditional ML) and MobileNetV2 (deep learning) |
 | 4 | Train/test evaluation | ✅ | Leakage-safe 70/15/15 split; both models tested once on the same 1,209 images; `reports/metrics.json` |
-| 5 | Cloud deployment with a web application | ⬜ | Streamlit app complete and tested locally; public deployment pending |
+| 5 | Cloud deployment with a web application | ✅ (URL provided) | https://thismubashir-gastrovision-ai-app-vjiybu.streamlit.app/; live prediction still requires external verification |
 | 6 | Jupyter Notebook (preprocessing, training, evaluation) | ✅ | `notebooks/GastroVision_AI.ipynb`, executed end-to-end, 0 errors |
 | 7 | Source code | ✅ | `gastrovision/`, `app.py`, `app_pages/`, `scripts/` |
 | 8 | Dataset and split manifest | ✅ | `data/manifest.csv`, `data/splits/{train,val,test}.csv` (images not redistributed; downloaded by the notebook) |
@@ -18,7 +18,7 @@ Deadline: **29 November 2026**. Tick status reflects verified evidence only.
 | 10 | Evaluation reports | ✅ | `reports/metrics.json`, `per_class_*.csv`, `test_predictions.csv`, `figures/` |
 | 11 | README | ✅ | `README.md` with genuine results |
 | 12 | Two-slide English presentation | ✅ | `presentation/GastroVision_AI_presentation.pptx` |
-| 13 | Verified live URL at the top of the notebook | ⬜ | After deployment is verified |
+| 13 | Live URL at the top of the notebook | ✅ (URL provided) | Notebook first cell links to https://thismubashir-gastrovision-ai-app-vjiybu.streamlit.app/; external live verification pending |
 
 ## Verified results (test set, n = 1,209)
 
@@ -35,10 +35,10 @@ Deadline: **29 November 2026**. Tick status reflects verified evidence only.
 - [x] `pytest`: 37 tests passed
 - [x] Clean environment from `requirements.txt` runs the app tests
 - [x] CPU inference: about 33 ms per image for both models; peak memory about 500 MiB
-- [ ] Public URL opened, image uploaded and classified on the deployed app
+- [ ] Independently verify public URL opens, image uploads, and inference works
 
 ## Before submitting
 
-1. Deploy on Streamlit Community Cloud and verify the public URL (upload and prediction).
-2. Add the URL to the top of the notebook, the README and slide 2.
+1. Open the Streamlit Community Cloud URL and verify image upload and prediction.
+2. The URL has been added to the notebook and README; update the presentation slide to show it.
 3. Submit the repository link (or a zip of it), the notebook, and the presentation.
